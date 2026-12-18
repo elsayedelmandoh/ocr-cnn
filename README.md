@@ -4,6 +4,7 @@
 
 - [Overview](#overview)
 - [Contributing](#contributing)
+- [Kaggle Notebook](#kaggle-notebook)
 - [Author](#author)
 
 ## Overview
@@ -13,6 +14,10 @@ OCR developed using CNN with TensorFlow that recognizes alphanumeric characters 
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
+
+## Kaggle Notebook
+
+The whole pipeline runs end to end on Kaggle: [Handwritten Character Recognition: A CNN for Digits and Capital Letters](https://www.kaggle.com/code/elsayedelmandoh/handwritten-character-recognition-cnn).
 
 ## Author
 
