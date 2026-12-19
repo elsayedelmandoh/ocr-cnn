@@ -19,6 +19,8 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 
 The whole pipeline runs end to end on Kaggle: [Handwritten Character Recognition: A CNN for Digits and Capital Letters](https://www.kaggle.com/code/elsayedelmandoh/handwritten-character-recognition-cnn).
 
+Weights & Biases: [handwritten-character-recognition-cnn](https://forge.coreweave.com/wandb/elsayedelmandoh7/handwritten-character-recognition-cnn) - the logged run.
+
 ## Author
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
